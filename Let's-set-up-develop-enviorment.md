@@ -19,6 +19,7 @@ export JAVA_HOME=$(/usr/libexec/java_home)
 を追記
 $ source ~/.bash_profile
 ```
+※ "/usr/libexec/java_home" はinstall されているjava情報を教えてくれる便利なcommand　
 
 Maven 3のインストール<br>
 http://weblabo.oscasierra.net/install-maven-31-macosx-with-homebrew/
