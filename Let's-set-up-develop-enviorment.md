@@ -13,9 +13,12 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 自分の環境では、"/System/Library/Java/JavaVirtualMachines/" 以下になっていたが、
 jdk のインストール先は、"/Library/Java/JavaVirtualMachines/" だった為、JAVA_HOMEのパスを変更。
 
-vim ~/.bash_profile 
+```
+$ vim ~/.bash_profile 
 export JAVA_HOME=$(/usr/libexec/java_home)
-source ~/.bash_profile
+を追記
+$ source ~/.bash_profile
+```
 
 Maven 3のインストール<br>
 http://weblabo.oscasierra.net/install-maven-31-macosx-with-homebrew/
