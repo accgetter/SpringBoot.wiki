@@ -1,6 +1,10 @@
 
-spring boot とは？<br>
+# spring boot とは？<br>
+## 概要的な情報
 http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
+note:
+### Spring Freamwork Document<br>
+http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html
 
 
 http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#<br>
