@@ -8,8 +8,8 @@ http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html
 #### JAX-RS
 今回RESTFulなAPIを作成するためこのフレームワークの知識が必要かもしれない
-https://jax-rs-spec.java.net/
-http://www.atmarkit.co.jp/ait/articles/1411/10/news105.html
+https://jax-rs-spec.java.net/<br>
+http://www.atmarkit.co.jp/ait/articles/1411/10/news105.html<br>
 ここがわかりやすかも
 
 #### Jersey
