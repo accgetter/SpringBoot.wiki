@@ -9,6 +9,8 @@ http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.
 #### JAX-RS
 今回RESTFulなAPIを作成するためこのフレームワークの知識が必要かもしれない
 https://jax-rs-spec.java.net/
+http://www.atmarkit.co.jp/ait/articles/1411/10/news105.html
+ここがわかりやすかも
 
 #### Jersey
 http://www.javacodegeeks.com/2015/01/getting-started-with-jersey-and-spring-boot.html
