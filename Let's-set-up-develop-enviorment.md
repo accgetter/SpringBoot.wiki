@@ -1,16 +1,16 @@
 
-spring boot とは？
+spring boot とは？<br>
 http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 
 
 http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#
-こちらのハンズオンの実行ログ
+こちらのハンズオンの実行ログ<br>
 
-latest java (今回は Version 8 Update 66)
+latest java (今回は Version 8 Update 66)<br>
 https://www.java.com/en/download/
 
-IntelliJ
+IntelliJ<br>
 https://www.jetbrains.com/idea/download/
 
-
+Lombok install<br>
 http://siosio.hatenablog.com/entry/2013/12/23/000054
