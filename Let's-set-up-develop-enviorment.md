@@ -7,8 +7,9 @@ http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 #### Spring Freamwork Document<br>
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html
 #### JAX-RS
+今回RESTFulなAPIを作成するためこのフレームワークの知識が必要かもしれない
 https://jax-rs-spec.java.net/
-今回RESTFulなAPIを作成するため
+
 #### Jersey
 http://www.javacodegeeks.com/2015/01/getting-started-with-jersey-and-spring-boot.html
 
