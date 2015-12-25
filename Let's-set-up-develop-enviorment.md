@@ -3,8 +3,8 @@ spring boot とは？<br>
 http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 
 
-http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#
-こちらのハンズオンの実行ログ<br>
+http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#<br>
+こちらのハンズオンの実行ログ
 
 latest java (今回は Version 8 Update 66)<br>
 https://www.java.com/en/download/
