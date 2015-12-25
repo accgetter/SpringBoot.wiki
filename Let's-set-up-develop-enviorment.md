@@ -6,6 +6,12 @@ http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 ### 関連情報
 #### Spring Freamwork Document<br>
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html
+#### JAX-RS
+https://jax-rs-spec.java.net/
+今回RESTFulなAPIを作成するため
+#### Jersey
+http://www.javacodegeeks.com/2015/01/getting-started-with-jersey-and-spring-boot.html
+
 
 ## 以下、ハンズオンの実行ログ
 http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#
