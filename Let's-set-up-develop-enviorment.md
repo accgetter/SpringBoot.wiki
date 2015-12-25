@@ -6,8 +6,16 @@ http://www.techscore.com/blog/2014/05/01/spring-boot-introduction/
 http://jsug-spring-boot-handson.readthedocs.org/en/latest/index.html#<br>
 こちらのハンズオンの実行ログ
 
-latest java (今回は Version 8 Update 66)<br>
-https://www.java.com/en/download/
+latest java (今回は Java SE Development Kit 8u65)<br>
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+
+自分の環境では、"/System/Library/Java/JavaVirtualMachines/" 以下になっていたが、
+jdk のインストール先は、"/Library/Java/JavaVirtualMachines/" だった為、JAVA_HOMEのパスを変更。
+
+vim ~/.bash_profile 
+export JAVA_HOME=$(/usr/libexec/java_home)
+source ~/.bash_profile
 
 Maven 3のインストール<br>
 http://weblabo.oscasierra.net/install-maven-31-macosx-with-homebrew/
