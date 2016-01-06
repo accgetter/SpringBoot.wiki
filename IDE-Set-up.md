@@ -19,7 +19,7 @@ Add root リンクをクリック<br>
 #### 1-1-3. Database Navigator インストール
 1. intellij IDEA を起動
 2. shift-key 二回
-3. plugin manager を起動
+3. plugins を起動
 4. "Database Navigator"　で検索しインストール
 
 
