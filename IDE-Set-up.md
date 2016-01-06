@@ -17,9 +17,11 @@ IDEは2種類あります。「IntelliJ IDEA」 か 「STS」を任意で選択�
 Add root リンクをクリック<br>
 
 #### 1-1-3. Database Navigator インストール
-* shift-key 二回
-* plugin manager を起動
-* "Database Navigator"　で検索しインストール
+1. intellij IDEA を起動
+2. shift-key 二回
+3. plugin manager を起動
+4. "Database Navigator"　で検索しインストール
+
 
 
 ### 1-2. Spring Toos Suite （STS）
