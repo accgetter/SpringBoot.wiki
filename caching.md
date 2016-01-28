@@ -1,0 +1,3 @@
+[https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-caching.html](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-caching.html)
+
+[http://demeranville.com/how-to-set-up-method-level-caching-with-annotations-using-javax-cache-jcache-jsr-107-and-guice/](http://demeranville.com/how-to-set-up-method-level-caching-with-annotations-using-javax-cache-jcache-jsr-107-and-guice/)
